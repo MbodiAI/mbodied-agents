@@ -92,7 +92,7 @@ def minimax_backend(minimax_api_key):
 
 def test_minimax_default_model_and_base_url(minimax_api_key):
     assert MiniMaxBackend.DEFAULT_MODEL == "MiniMax-M3.1-Flash"
-    assert MiniMaxBackend.SUPPORTED_MODELS == ("MiniMax-M3.1-Flash", "MiniMax-M3")
+    assert MiniMaxBackend.SUPPORTED_MODELS == ("MiniMax-M3.1-Flash", "MiniMax-M4", "MiniMax-M3")
     assert MiniMaxBackend(api_key=minimax_api_key, client=FakeOpenAI()).base_url == "https://api.minimax.io/v1"
 
 

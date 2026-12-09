@@ -98,7 +98,7 @@ class MiniMaxBackend(OpenAIBackendMixin):
 
     DEFAULT_MODEL = "MiniMax-M3.1-Flash"
     # Recommended models; explicit legacy and custom model IDs remain accepted.
-    SUPPORTED_MODELS = ("MiniMax-M3.1-Flash", "MiniMax-M3")
+    SUPPORTED_MODELS = ("MiniMax-M3.1-Flash", "MiniMax-M4", "MiniMax-M3")
     INITIAL_CONTEXT = [
         Message(role="system", content="You are a robot with advanced spatial reasoning."),
     ]

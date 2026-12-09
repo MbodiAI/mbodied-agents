@@ -66,7 +66,7 @@ def transport_capture():
 
 @pytest.mark.parametrize("api_format", ["openai", "anthropic"])
 @pytest.mark.parametrize("region", ["global_en", "cn_zh", "global", "cn"])
-@pytest.mark.parametrize("model", [None, "MiniMax-M3.1-Flash", "MiniMax-M3", "MiniMax-M2.7", "saved-custom-model"])
+@pytest.mark.parametrize("model", [None, "MiniMax-M3.1-Flash", "MiniMax-M4", "MiniMax-M3", "MiniMax-M2.7", "saved-custom-model"])
 @pytest.mark.parametrize("streaming", [False, True])
 def test_language_agent_serialized_model_and_history(transport_capture, api_format, region, model, streaming):
     requests, transport = transport_capture
